@@ -1,0 +1,16 @@
+{
+  "id": "single-tripod",
+  "label": "Survey tripod · 1 item",
+  "loanId": "survey-tripod-01",
+  "title": "Survey tripod",
+  "summary": "Single-item loan used to walk one item all the way through claim and review without any multi-item bookkeeping.",
+  "itemCount": 1,
+  "caps": ["0.005"],
+  "deposit": "0.01",
+  "stake": "0.001",
+  "claimWindow": "4",
+  "respondWindow": "3",
+  "acceptInDays": 2,
+  "returnInDays": 5,
+  "inventory": "# Equipment inventory — survey tripod\n\nCommitted by the lender before the offer opened.\n\nI1 Aluminium survey tripod with fluid head, serial 9082-C. Levelling bubble\nclear, quick release plate present, leg clamps tight. Two shallow scratches on\nthe centre column that are recorded here as pre-existing.\n\nCondition notes. A scratch that appears elsewhere on the column is damage\nbeyond fair wear. An item that does not come back counts as damaged.\n"
+}

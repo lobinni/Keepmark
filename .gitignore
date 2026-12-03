@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.local
+*.tsbuildinfo
+__pycache__
+*.pyc
+.venv
+reports/*.json
+reports/*.md
+!reports/README.md

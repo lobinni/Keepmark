@@ -1,0 +1,49 @@
+{
+  "networks": {
+    "studionet": {
+      "chainId": 61999,
+      "rpcUrl": "https://studio.genlayer.com/api",
+      "explorer": "https://explorer-studio.genlayer.com",
+      "currency": "GEN",
+      "sdkChain": "studionet"
+    },
+    "localnet": {
+      "chainId": 61998,
+      "rpcUrl": "http://localhost:8545",
+      "explorer": "",
+      "currency": "GEN",
+      "sdkChain": "localnet"
+    },
+    "testnet-bradbury": {
+      "chainId": 61996,
+      "rpcUrl": "https://bradbury.genlayer.com/api",
+      "explorer": "https://explorer-bradbury.genlayer.com",
+      "currency": "GEN",
+      "sdkChain": "testnetBradbury"
+    }
+  },
+  "active": "studionet",
+  "contracts": {
+    "studionet": {
+      "address": "0xBcD687e9360E078a09BF9AE79ED861BFF620c99B",
+      "deployedAt": "recorded from the explorer entry",
+      "deployer": "",
+      "sourceSha256": "77bbb263fc79bbf857813ea943f552a03476b7365b76c75cef91fd569bb1c92b",
+      "notes": "Live deployment on GenLayer Studionet. This file is the only place an address is recorded: pages, API routes, scripts and the verification gate all resolve it from here."
+    },
+    "localnet": {
+      "address": "",
+      "deployedAt": "",
+      "deployer": "",
+      "sourceSha256": "",
+      "notes": ""
+    },
+    "testnet-bradbury": {
+      "address": "",
+      "deployedAt": "",
+      "deployer": "",
+      "sourceSha256": "",
+      "notes": ""
+    }
+  }
+}
