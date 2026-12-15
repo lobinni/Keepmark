@@ -1,0 +1,49 @@
+{
+  "networks": {
+    "studionet": {
+      "chainId": 61999,
+      "rpcUrl": "https://studio.genlayer.com/api",
+      "explorer": "https://explorer-studio.genlayer.com",
+      "currency": "GEN",
+      "sdkChain": "studionet"
+    },
+    "localnet": {
+      "chainId": 61998,
+      "rpcUrl": "http://localhost:8545",
+      "explorer": "",
+      "currency": "GEN",
+      "sdkChain": "localnet"
+    },
+    "testnet-bradbury": {
+      "chainId": 61996,
+      "rpcUrl": "https://bradbury.genlayer.com/api",
+      "explorer": "https://explorer-bradbury.genlayer.com",
+      "currency": "GEN",
+      "sdkChain": "testnetBradbury"
+    }
+  },
+  "active": "studionet",
+  "contracts": {
+    "studionet": {
+      "address": "0xFbbFf86DFCe89Bda851662A2c801Ed7C2f43a1E0",
+      "deployedAt": "recorded from the explorer entry",
+      "deployer": "",
+      "sourceSha256": "67f5fe5ddac664f3c30d15681c78082e1fb0cb447a361c84529dcd408b79d49c",
+      "notes": "Live deployment on GenLayer Studionet. This file is the only place an address is recorded: pages, API routes, scripts and the verification gate all resolve it from here. The published source includes the settlement fix, so sourceSha256 matches contracts/keepmark.py exactly."
+    },
+    "localnet": {
+      "address": "",
+      "deployedAt": "",
+      "deployer": "",
+      "sourceSha256": "",
+      "notes": ""
+    },
+    "testnet-bradbury": {
+      "address": "",
+      "deployedAt": "",
+      "deployer": "",
+      "sourceSha256": "",
+      "notes": ""
+    }
+  }
+}
